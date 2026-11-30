@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/Amrinder-singh001/Leet_code_solutions/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/Amrinder-singh001/Leet_code_solutions/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/Amrinder-singh001/Leet_code_solutions/tree/master/0268-missing-number) |
 ## Binary Search
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/Amrinder-singh001/Leet_code_solutions/tree/master/0021-merge-two-sorted-lists) |
+| [0050-powx-n](https://github.com/Amrinder-singh001/Leet_code_solutions/tree/master/0050-powx-n) |
 | [0234-palindrome-linked-list](https://github.com/Amrinder-singh001/Leet_code_solutions/tree/master/0234-palindrome-linked-list) |
 ## Greedy
 |  |
