@@ -84,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Amrinder-singh001/Leet_code_solutions/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0027-remove-element](https://github.com/Amrinder-singh001/Leet_code_solutions/tree/master/0027-remove-element) |
 | [0086-partition-list](https://github.com/Amrinder-singh001/Leet_code_solutions/tree/master/0086-partition-list) |
+| [0125-valid-palindrome](https://github.com/Amrinder-singh001/Leet_code_solutions/tree/master/0125-valid-palindrome) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Amrinder-singh001/Leet_code_solutions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0234-palindrome-linked-list](https://github.com/Amrinder-singh001/Leet_code_solutions/tree/master/0234-palindrome-linked-list) |
 | [0295-find-median-from-data-stream](https://github.com/Amrinder-singh001/Leet_code_solutions/tree/master/0295-find-median-from-data-stream) |
@@ -151,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/Amrinder-singh001/Leet_code_solutions/tree/master/0032-longest-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/Amrinder-singh001/Leet_code_solutions/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/Amrinder-singh001/Leet_code_solutions/tree/master/0058-length-of-last-word) |
+| [0125-valid-palindrome](https://github.com/Amrinder-singh001/Leet_code_solutions/tree/master/0125-valid-palindrome) |
 | [0678-valid-parenthesis-string](https://github.com/Amrinder-singh001/Leet_code_solutions/tree/master/0678-valid-parenthesis-string) |
 | [0844-backspace-string-compare](https://github.com/Amrinder-singh001/Leet_code_solutions/tree/master/0844-backspace-string-compare) |
 | [1864-minimum-number-of-swaps-to-make-the-binary-string-alternating](https://github.com/Amrinder-singh001/Leet_code_solutions/tree/master/1864-minimum-number-of-swaps-to-make-the-binary-string-alternating) |
