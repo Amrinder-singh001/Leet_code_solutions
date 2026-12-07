@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/Amrinder-singh001/Leet_code_solutions/tree/master/0014-longest-common-prefix) |
 | [0027-remove-element](https://github.com/Amrinder-singh001/Leet_code_solutions/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/Amrinder-singh001/Leet_code_solutions/tree/master/0035-search-insert-position) |
+| [0041-first-missing-positive](https://github.com/Amrinder-singh001/Leet_code_solutions/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/Amrinder-singh001/Leet_code_solutions/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/Amrinder-singh001/Leet_code_solutions/tree/master/0053-maximum-subarray) |
 | [0200-number-of-islands](https://github.com/Amrinder-singh001/Leet_code_solutions/tree/master/0200-number-of-islands) |
@@ -24,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0041-first-missing-positive](https://github.com/Amrinder-singh001/Leet_code_solutions/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/Amrinder-singh001/Leet_code_solutions/tree/master/0049-group-anagrams) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Amrinder-singh001/Leet_code_solutions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0242-valid-anagram](https://github.com/Amrinder-singh001/Leet_code_solutions/tree/master/0242-valid-anagram) |
