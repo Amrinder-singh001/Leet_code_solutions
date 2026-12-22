@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/Amrinder-singh001/Leet_code_solutions/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/Amrinder-singh001/Leet_code_solutions/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/Amrinder-singh001/Leet_code_solutions/tree/master/0268-missing-number) |
+| [0365-water-and-jug-problem](https://github.com/Amrinder-singh001/Leet_code_solutions/tree/master/0365-water-and-jug-problem) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/Amrinder-singh001/Leet_code_solutions/tree/master/1822-sign-of-the-product-of-an-array) |
 ## Binary Search
 |  |
@@ -203,10 +204,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/Amrinder-singh001/Leet_code_solutions/tree/master/0200-number-of-islands) |
+| [0365-water-and-jug-problem](https://github.com/Amrinder-singh001/Leet_code_solutions/tree/master/0365-water-and-jug-problem) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/Amrinder-singh001/Leet_code_solutions/tree/master/0200-number-of-islands) |
+| [0365-water-and-jug-problem](https://github.com/Amrinder-singh001/Leet_code_solutions/tree/master/0365-water-and-jug-problem) |
 ## Union-Find
 |  |
 | ------- |
@@ -245,4 +248,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/Amrinder-singh001/Leet_code_solutions/tree/master/0225-implement-stack-using-queues) |
+## Bézout's Lemma
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/Amrinder-singh001/Leet_code_solutions/tree/master/0365-water-and-jug-problem) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/Amrinder-singh001/Leet_code_solutions/tree/master/0365-water-and-jug-problem) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/Amrinder-singh001/Leet_code_solutions/tree/master/0365-water-and-jug-problem) |
+## Extended Euclidean Algorithm
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/Amrinder-singh001/Leet_code_solutions/tree/master/0365-water-and-jug-problem) |
 <!---LeetCode Topics End-->
